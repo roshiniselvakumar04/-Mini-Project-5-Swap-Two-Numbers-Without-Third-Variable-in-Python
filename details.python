@@ -1,0 +1,24 @@
+1. Project Title 
+Swap Two Numbers Without Using a Third Variable in Python 
+2.	Aim 
+To design a Python program that allows the user to input two numbers and swap their values without using any extra variable, displaying the result clearly. 
+3.	Problem Statement 
+To create a Python program that swaps the values of two numbers using arithmetic operators and displays the result. This demonstrates the concept of operator-based manipulation in Python. 
+4.	Objectives 
+•	To swap two numbers without using a third variable. 
+•	To use arithmetic operators effectively. 
+•	To strengthen logical thinking in programming. 
+•	To understand basic input/output handling in Python. 
+5.	Tools Used 
+Python 3 
+•
+	•	VS Code / IDLE 
+6.	Description 
+This project allows the user to enter two numbers and swaps their values using arithmetic operators. The program avoids the need for a temporary variable, making it more efficient and demonstrating a classic programming trick. 
+7.	Algorithm 
+1.	Start
+2.	Read two numbers (a and b) from the user
+3.	Swap the numbers using arithmetic operators: 
+o 	a = a + b o 	b = a - b o 	a = a - b 
+4.	Display the swapped values
+5.	Stop 
